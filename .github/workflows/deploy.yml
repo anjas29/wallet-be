@@ -103,30 +103,18 @@ jobs:
     needs: build
     runs-on: ubuntu-latest
     if: github.ref == 'refs/heads/main'
-    permissions:
-      packages: read
+    permissions: {}
 
     steps:
-      - name: Deploy to VPS via SSH
-        uses: appleboy/ssh-action@v1.0.1
+      # Dokploy pulls the :latest image pushed by the build job and restarts the app.
+      # Success here only means Dokploy accepted the request; the result is in Dokploy.
+      - name: Trigger Dokploy deploy
         env:
-          GHCR_USER: ${{ github.actor }}
-          GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          host: ${{ secrets.VPS_HOST }}
-          username: ${{ secrets.VPS_USER }}
-          key: ${{ secrets.VPS_SSH_KEY }}
-          port: ${{ secrets.VPS_PORT || 22 }}
-          envs: GHCR_USER,GHCR_TOKEN
-          script: |
-            set -e
-            # The job token expires when the job ends, so log out afterwards rather than
-            # leaving a stale credential in ~/.docker/config.json.
-            echo "$GHCR_TOKEN" | docker login ghcr.io -u "$GHCR_USER" --password-stdin
-            cd ${{ secrets.VPS_DOCKER_COMPOSE_PATH }}
-            docker compose pull app
-            docker compose up -d --remove-orphans
-            docker logout ghcr.io
-            docker compose exec -T app php artisan migrate --force
-            docker compose exec -T app php artisan optimize:clear
-            docker image prune -f
+          DOKPLOY_URL: ${{ secrets.DOKPLOY_URL }}
+          DOKPLOY_API_KEY: ${{ secrets.DOKPLOY_API_KEY }}
+          DOKPLOY_APP_ID: ${{ secrets.DOKPLOY_APP_ID }}
+        run: |
+          curl --fail-with-body -sS --max-time 30 -X POST "$DOKPLOY_URL/api/application.deploy" \
+            -H "x-api-key: $DOKPLOY_API_KEY" \
+            -H "Content-Type: application/json" \
+            -d "{\"applicationId\": \"$DOKPLOY_APP_ID\"}"
