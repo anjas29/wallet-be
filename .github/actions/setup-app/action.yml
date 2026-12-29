@@ -1,0 +1,28 @@
+name: Set up the app
+description: PHP, Composer packages and a throwaway .env
+
+inputs:
+  coverage:
+    description: Coverage driver (none or pcov)
+    default: none
+
+runs:
+  using: composite
+  steps:
+    - uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # 2.41.0
+      with:
+        php-version: '8.4'
+        extensions: mbstring, pdo_pgsql, tokenizer, xml, curl, intl, bcmath, zip, gd, exif
+        coverage: ${{ inputs.coverage }}
+
+    - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: ~/.composer/cache/files
+        key: ${{ runner.os }}-composer-${{ hashFiles('composer.lock') }}
+        restore-keys: ${{ runner.os }}-composer-
+
+    - shell: bash
+      run: |
+        composer install --no-interaction --prefer-dist --no-progress
+        cp .env.example .env
+        php artisan key:generate

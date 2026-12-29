@@ -1,0 +1,2 @@
+# STRIPE_WEBHOOK_SECRET is empty there; Gitleaks read the next line (CASHIER_CURRENCY=usd) as its value.
+eef590bf7c81955957414786346100d671c8919a:.env.example:generic-api-key:111

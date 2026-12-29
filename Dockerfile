@@ -23,6 +23,10 @@ COPY . .
 RUN composer dump-autoload --optimize --no-dev \
     && php artisan storage:link
 
+# Lets a deploy confirm which commit is live. Last, so that it doesn't invalidate the cache.
+ARG GIT_SHA=dev
+RUN printf '%s' "$GIT_SHA" > public/version.txt
+
 EXPOSE 8000
 
 CMD ["php", "artisan", "serve", "--host=0.0.0.0", "--port=8000"]
