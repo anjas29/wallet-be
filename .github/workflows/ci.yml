@@ -210,12 +210,14 @@ jobs:
           mkdir "$RUNNER_TEMP/api"
           php artisan migrate --force
           php artisan scramble:export --path="$RUNNER_TEMP/api/new.json"
-          cp .env "$RUNNER_TEMP/env"
-          git checkout --quiet --force "$BASE_SHA"
-          composer install --no-interaction --prefer-dist --no-progress --quiet
-          cp "$RUNNER_TEMP/env" .env
-          php artisan migrate:fresh --force
-          php artisan scramble:export --path="$RUNNER_TEMP/api/old.json"
+          git worktree add --quiet "$RUNNER_TEMP/base" "$BASE_SHA"
+          cp .env "$RUNNER_TEMP/base/.env"
+          (
+            cd "$RUNNER_TEMP/base"
+            composer install --no-interaction --prefer-dist --no-progress --quiet
+            php artisan migrate:fresh --force
+            php artisan scramble:export --path="$RUNNER_TEMP/api/old.json"
+          )
           {
             echo '## API changes that could break the mobile app'
             echo '```'
