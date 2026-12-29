@@ -126,12 +126,14 @@ jobs:
           hadolint/hadolint:v2.18.0@sha256:e4093683fae651e75680fc691340cc9c1b800f207c9f7a87e60d25658bd8ae57
           hadolint --ignore DL3008 - < Dockerfile
 
-      # Report only: the packages already had known vulnerabilities when this was added.
-      # Remove continue-on-error once they are updated, so that new ones block a merge.
-      - name: Vulnerable PHP packages (composer audit, report only)
+      # High and critical ones fail a pull request and the weekly run. A deploy only reports
+      # them, so that a newly published vulnerability can't hold up an urgent fix.
+      - name: Vulnerable PHP packages (composer audit)
         if: ${{ !cancelled() }}
-        continue-on-error: true
-        run: composer audit --locked --no-dev --no-interaction
+        continue-on-error: ${{ github.event_name != 'pull_request' && github.event_name != 'schedule' }}
+        run: >-
+          composer audit --locked --no-dev --no-interaction --abandoned=report
+          --ignore-severity=low --ignore-severity=medium
 
   image:
     name: Build, start and scan the image
@@ -157,9 +159,9 @@ jobs:
       - name: Start it and check that it works
         run: .github/scripts/smoke-test-image.sh wallet-be:ci "$GITHUB_SHA"
 
-      # Report only, for the same reason as composer audit above.
-      - name: Vulnerabilities in the image (Trivy, report only)
-        continue-on-error: true
+      # Blocks and reports in the same cases as composer audit above.
+      - name: Vulnerabilities in the image (Trivy)
+        continue-on-error: ${{ github.event_name != 'pull_request' && github.event_name != 'schedule' }}
         run: >-
           docker run --rm -v /var/run/docker.sock:/var/run/docker.sock
           ghcr.io/aquasecurity/trivy:0.77.0@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36
