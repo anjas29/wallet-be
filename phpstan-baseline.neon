@@ -1,0 +1,1747 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$type\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Console/Commands/GenerateRecurringTransactions.php
+
+		-
+			message: '#^Using nullsafe method call on non\-nullable type Laravel\\Sanctum\\PersonalAccessToken\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Http/Controllers/Api/V1/AuthController.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AccountResource\:\:\$balance\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AccountResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AccountResource\:\:\$color\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AccountResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AccountResource\:\:\$created_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AccountResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AccountResource\:\:\$deleted_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AccountResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AccountResource\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AccountResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AccountResource\:\:\$initial_balance\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AccountResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AccountResource\:\:\$is_default\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AccountResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AccountResource\:\:\$name\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AccountResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AccountResource\:\:\$notes\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AccountResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AccountResource\:\:\$type\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AccountResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AccountResource\:\:\$updated_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AccountResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AccountResource\:\:\$user_currency_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AccountResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AccountResource\:\:\$user_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AccountResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AiConversationResource\:\:\$created_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AiConversationResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AiConversationResource\:\:\$deleted_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AiConversationResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AiConversationResource\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AiConversationResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AiConversationResource\:\:\$last_message_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AiConversationResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AiConversationResource\:\:\$title\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AiConversationResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AiConversationResource\:\:\$updated_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AiConversationResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AiConversationResource\:\:\$user_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AiConversationResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AiMessageResource\:\:\$content\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AiMessageResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AiMessageResource\:\:\$conversation_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AiMessageResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AiMessageResource\:\:\$created_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AiMessageResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AiMessageResource\:\:\$deleted_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AiMessageResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AiMessageResource\:\:\$error\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AiMessageResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AiMessageResource\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AiMessageResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AiMessageResource\:\:\$image_mime\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AiMessageResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AiMessageResource\:\:\$image_path\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AiMessageResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AiMessageResource\:\:\$role\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AiMessageResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\AiMessageResource\:\:\$updated_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/AiMessageResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\BudgetResource\:\:\$amount\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/BudgetResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\BudgetResource\:\:\$category_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/BudgetResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\BudgetResource\:\:\$created_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/BudgetResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\BudgetResource\:\:\$deleted_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/BudgetResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\BudgetResource\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/BudgetResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\BudgetResource\:\:\$period_end\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/BudgetResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\BudgetResource\:\:\$period_start\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/BudgetResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\BudgetResource\:\:\$period_type\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/BudgetResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\BudgetResource\:\:\$remaining\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/BudgetResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\BudgetResource\:\:\$spent\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/BudgetResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\BudgetResource\:\:\$updated_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/BudgetResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\BudgetResource\:\:\$user_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/BudgetResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\CategoryResource\:\:\$color\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/CategoryResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\CategoryResource\:\:\$created_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/CategoryResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\CategoryResource\:\:\$deleted_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/CategoryResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\CategoryResource\:\:\$icon\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/CategoryResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\CategoryResource\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/CategoryResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\CategoryResource\:\:\$name\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/CategoryResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\CategoryResource\:\:\$type\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/CategoryResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\CategoryResource\:\:\$updated_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/CategoryResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\CurrencyResource\:\:\$code\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/CurrencyResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\CurrencyResource\:\:\$created_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/CurrencyResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\CurrencyResource\:\:\$decimal_places\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/CurrencyResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\CurrencyResource\:\:\$deleted_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/CurrencyResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\CurrencyResource\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/CurrencyResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\CurrencyResource\:\:\$name\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/CurrencyResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\CurrencyResource\:\:\$symbol\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/CurrencyResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\CurrencyResource\:\:\$updated_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/CurrencyResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\LiabilityPaymentResource\:\:\$account_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/LiabilityPaymentResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\LiabilityPaymentResource\:\:\$amount\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/LiabilityPaymentResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\LiabilityPaymentResource\:\:\$created_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/LiabilityPaymentResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\LiabilityPaymentResource\:\:\$deleted_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/LiabilityPaymentResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\LiabilityPaymentResource\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/LiabilityPaymentResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\LiabilityPaymentResource\:\:\$liability_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/LiabilityPaymentResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\LiabilityPaymentResource\:\:\$note\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/LiabilityPaymentResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\LiabilityPaymentResource\:\:\$payment_date\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/LiabilityPaymentResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\LiabilityPaymentResource\:\:\$updated_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/LiabilityPaymentResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\LiabilityResource\:\:\$created_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/LiabilityResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\LiabilityResource\:\:\$deleted_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/LiabilityResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\LiabilityResource\:\:\$due_date\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/LiabilityResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\LiabilityResource\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/LiabilityResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\LiabilityResource\:\:\$interest_rate\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/LiabilityResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\LiabilityResource\:\:\$is_settled\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/LiabilityResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\LiabilityResource\:\:\$name\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/LiabilityResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\LiabilityResource\:\:\$notes\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/LiabilityResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\LiabilityResource\:\:\$paid_amount\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/LiabilityResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\LiabilityResource\:\:\$principal_amount\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/LiabilityResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\LiabilityResource\:\:\$remaining_balance\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/LiabilityResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\LiabilityResource\:\:\$type\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/LiabilityResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\LiabilityResource\:\:\$updated_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/LiabilityResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\LiabilityResource\:\:\$user_currency_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/LiabilityResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\LiabilityResource\:\:\$user_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/LiabilityResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\RecurringTransactionResource\:\:\$account_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/RecurringTransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\RecurringTransactionResource\:\:\$amount\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/RecurringTransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\RecurringTransactionResource\:\:\$category_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/RecurringTransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\RecurringTransactionResource\:\:\$created_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/RecurringTransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\RecurringTransactionResource\:\:\$deleted_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/RecurringTransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\RecurringTransactionResource\:\:\$description\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/RecurringTransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\RecurringTransactionResource\:\:\$end_date\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/RecurringTransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\RecurringTransactionResource\:\:\$frequency\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/RecurringTransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\RecurringTransactionResource\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/RecurringTransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\RecurringTransactionResource\:\:\$is_active\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/RecurringTransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\RecurringTransactionResource\:\:\$next_run_date\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/RecurringTransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\RecurringTransactionResource\:\:\$start_date\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/RecurringTransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\RecurringTransactionResource\:\:\$updated_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/RecurringTransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\RecurringTransactionResource\:\:\$user_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/RecurringTransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\SubscriptionPlanResource\:\:\$best_value\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/SubscriptionPlanResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\SubscriptionPlanResource\:\:\$description\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/SubscriptionPlanResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\SubscriptionPlanResource\:\:\$features\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/SubscriptionPlanResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\SubscriptionPlanResource\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/SubscriptionPlanResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\SubscriptionPlanResource\:\:\$interval\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/SubscriptionPlanResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\SubscriptionPlanResource\:\:\$interval_count\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/SubscriptionPlanResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\SubscriptionPlanResource\:\:\$name\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/SubscriptionPlanResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\SubscriptionPlanResource\:\:\$price_amount\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/SubscriptionPlanResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\SubscriptionPlanResource\:\:\$price_saved\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/SubscriptionPlanResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\SubscriptionPlanResource\:\:\$slug\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/SubscriptionPlanResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\SubscriptionPlanResource\:\:\$trial_days\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/SubscriptionPlanResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransactionResource\:\:\$account\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransactionResource\:\:\$account_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransactionResource\:\:\$amount\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransactionResource\:\:\$category_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransactionResource\:\:\$created_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransactionResource\:\:\$deleted_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransactionResource\:\:\$description\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransactionResource\:\:\$exchange_rate_to_anchor\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransactionResource\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransactionResource\:\:\$transaction_date\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransactionResource\:\:\$type\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransactionResource\:\:\$updated_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransactionResource\:\:\$user_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransactionResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransferResource\:\:\$created_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransferResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransferResource\:\:\$deleted_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransferResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransferResource\:\:\$description\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransferResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransferResource\:\:\$exchange_rate\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransferResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransferResource\:\:\$fee\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransferResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransferResource\:\:\$from_account_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransferResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransferResource\:\:\$from_amount\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransferResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransferResource\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransferResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransferResource\:\:\$to_account_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransferResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransferResource\:\:\$to_amount\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransferResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransferResource\:\:\$transfer_date\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransferResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransferResource\:\:\$updated_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransferResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\TransferResource\:\:\$user_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/TransferResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\UserCategoryResource\:\:\$color\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/UserCategoryResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\UserCategoryResource\:\:\$created_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/UserCategoryResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\UserCategoryResource\:\:\$deleted_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/UserCategoryResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\UserCategoryResource\:\:\$icon\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/UserCategoryResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\UserCategoryResource\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/UserCategoryResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\UserCategoryResource\:\:\$name\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/UserCategoryResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\UserCategoryResource\:\:\$type\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/UserCategoryResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\UserCategoryResource\:\:\$updated_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/UserCategoryResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\UserCurrencyResource\:\:\$created_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/UserCurrencyResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\UserCurrencyResource\:\:\$currency_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/UserCurrencyResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\UserCurrencyResource\:\:\$exchange_rate\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/UserCurrencyResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\UserCurrencyResource\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/UserCurrencyResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\UserCurrencyResource\:\:\$is_anchor\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/UserCurrencyResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\UserCurrencyResource\:\:\$updated_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/UserCurrencyResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\UserCurrencyResource\:\:\$user_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/UserCurrencyResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\UserResource\:\:\$avatar_path\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Http/Resources/UserResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\UserResource\:\:\$created_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/UserResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\UserResource\:\:\$email\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/UserResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\UserResource\:\:\$email_verified_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/UserResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\UserResource\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/UserResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\UserResource\:\:\$name\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/UserResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\UserResource\:\:\$role\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/UserResource.php
+
+		-
+			message: '#^Access to an undefined property App\\Http\\Resources\\UserResource\:\:\$updated_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Resources/UserResource.php
+
+		-
+			message: '#^Call to an undefined method App\\Http\\Resources\\UserResource\:\:needsOnboarding\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Http/Resources/UserResource.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Relations\\HasMany\:\:withTrashed\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Models/User.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$deleted_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/AccountService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Services/AccountService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$initial_balance\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/AccountService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$is_default\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/AccountService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$user_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/AccountService.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\:\:withTrashed\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Services/AccountService.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\<Illuminate\\Database\\Eloquent\\Model\>\:\:withTrashed\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Services/AccountService.php
+
+		-
+			message: '#^Method App\\Services\\AccountService\:\:createOrUpdate\(\) should return App\\Models\\Account but returns Illuminate\\Database\\Eloquent\\Model\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/AccountService.php
+
+		-
+			message: '#^Method App\\Services\\AccountService\:\:find\(\) should return App\\Models\\Account\|null but returns Illuminate\\Database\\Eloquent\\Model\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/AccountService.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Account\:\:\$balance\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Services/Ai/AnalystToolService.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Transaction\:\:\$bucket\.$#'
+			identifier: property.notFound
+			count: 3
+			path: app/Services/Ai/AnalystToolService.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Transaction\:\:\$count\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/Ai/AnalystToolService.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Transaction\:\:\$total\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Services/Ai/AnalystToolService.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Transfer\:\:\$from_account\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/Ai/AnalystToolService.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Transfer\:\:\$to_account\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/Ai/AnalystToolService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$amount\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/Ai/AnalystToolService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$category\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/Ai/AnalystToolService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$code\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/Ai/AnalystToolService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$currency\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/Ai/AnalystToolService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$due_date\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/Ai/AnalystToolService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$exchange_rate\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/Ai/AnalystToolService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/Ai/AnalystToolService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$is_settled\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/Ai/AnalystToolService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$name\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/Ai/AnalystToolService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$paid_amount\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/Ai/AnalystToolService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$period_type\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/Ai/AnalystToolService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$principal_amount\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/Ai/AnalystToolService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$remaining\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Services/Ai/AnalystToolService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$remaining_balance\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/Ai/AnalystToolService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$spent\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/Ai/AnalystToolService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$type\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/Ai/AnalystToolService.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<\(int\|string\),Illuminate\\Database\\Eloquent\\Model\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Services/Ai/AnalystToolService.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Transfer\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Services/Ai/AnalystToolService.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>exchange_rate" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 2
+			path: app/Services/Ai/AnalystToolService.php
+
+		-
+			message: '#^Comparison operation "\<" between int\<0, 1\> and 240 is always true\.$#'
+			identifier: smaller.alwaysTrue
+			count: 1
+			path: app/Services/Ai/MarkdownStripFilter.php
+
+		-
+			message: '#^Comparison operation "\<" between int\<0, 6\> and 240 is always true\.$#'
+			identifier: smaller.alwaysTrue
+			count: 1
+			path: app/Services/Ai/MarkdownStripFilter.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$deleted_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/AiConversationService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/AiConversationService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$user_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/AiConversationService.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\:\:withTrashed\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Services/AiConversationService.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\<Illuminate\\Database\\Eloquent\\Model\>\:\:withTrashed\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Services/AiConversationService.php
+
+		-
+			message: '#^Method App\\Services\\AiConversationService\:\:createOrUpdate\(\) should return App\\Models\\AiConversation but returns Illuminate\\Database\\Eloquent\\Model\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/AiConversationService.php
+
+		-
+			message: '#^Method App\\Services\\AiConversationService\:\:find\(\) should return App\\Models\\AiConversation\|null but returns Illuminate\\Database\\Eloquent\\Model\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/AiConversationService.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Model\:\:createToken\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Services/AuthTokenService.php
+
+		-
+			message: '#^Cannot call method isPast\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Services/AuthTokenService.php
+
+		-
+			message: '#^Method App\\Services\\AuthTokenService\:\:refresh\(\) should return array\{user\: App\\Models\\User, token\: string, refresh_token\: string, refresh_expires_at\: string\} but returns array\{user\: Illuminate\\Database\\Eloquent\\Model, token\: mixed, refresh_token\: string, refresh_expires_at\: string\}\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/AuthTokenService.php
+
+		-
+			message: '#^Parameter \#1 \$user of method App\\Services\\AuthTokenService\:\:mintRefreshToken\(\) expects App\\Models\\User, Illuminate\\Database\\Eloquent\\Model given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Services/AuthTokenService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$amount\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/BudgetService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$category_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/BudgetService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$deleted_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/BudgetService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/BudgetService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$user_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/BudgetService.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\:\:withTrashed\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Services/BudgetService.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\<Illuminate\\Database\\Eloquent\\Model\>\:\:withTrashed\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Services/BudgetService.php
+
+		-
+			message: '#^Cannot call method copy\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 2
+			path: app/Services/BudgetService.php
+
+		-
+			message: '#^Method App\\Services\\BudgetService\:\:createOrUpdate\(\) should return App\\Models\\Budget but returns Illuminate\\Database\\Eloquent\\Model\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/BudgetService.php
+
+		-
+			message: '#^Method App\\Services\\BudgetService\:\:find\(\) should return App\\Models\\Budget\|null but returns Illuminate\\Database\\Eloquent\\Model\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/BudgetService.php
+
+		-
+			message: '#^Parameter \#1 \$budget of method App\\Services\\BudgetService\:\:resolvePeriod\(\) expects App\\Models\\Budget, Illuminate\\Database\\Eloquent\\Model\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Services/BudgetService.php
+
+		-
+			message: '#^Parameter \#1 \$groupBy of method Illuminate\\Support\\Collection\<\(int\|string\),Illuminate\\Database\\Eloquent\\Model\>\:\:groupBy\(\) expects \(callable\(Illuminate\\Database\\Eloquent\\Model, int\|string\)\: non\-falsy\-string\)\|list\<Closure\|string\>\|string, Closure\(App\\Models\\Budget\)\: non\-falsy\-string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Services/BudgetService.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\:\:withTrashed\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Services/CategoryService.php
+
+		-
+			message: '#^Method App\\Services\\CategoryService\:\:find\(\) should return App\\Models\\Category\|null but returns Illuminate\\Database\\Eloquent\\Model\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/CategoryService.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\:\:withTrashed\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Services/CurrencyService.php
+
+		-
+			message: '#^Method App\\Services\\CurrencyService\:\:find\(\) should return App\\Models\\Currency\|null but returns Illuminate\\Database\\Eloquent\\Model\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/CurrencyService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$deleted_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/LiabilityPaymentService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/LiabilityPaymentService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$user_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/LiabilityPaymentService.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\:\:withTrashed\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Services/LiabilityPaymentService.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\<Illuminate\\Database\\Eloquent\\Model\>\:\:withTrashed\(\)\.$#'
+			identifier: method.notFound
+			count: 2
+			path: app/Services/LiabilityPaymentService.php
+
+		-
+			message: '#^Method App\\Services\\LiabilityPaymentService\:\:createOrUpdate\(\) should return App\\Models\\LiabilityPayment but returns Illuminate\\Database\\Eloquent\\Model\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/LiabilityPaymentService.php
+
+		-
+			message: '#^Method App\\Services\\LiabilityPaymentService\:\:find\(\) should return App\\Models\\LiabilityPayment\|null but returns Illuminate\\Database\\Eloquent\\Model\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/LiabilityPaymentService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$deleted_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/LiabilityService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Services/LiabilityService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$principal_amount\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/LiabilityService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$user_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/LiabilityService.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\:\:withTrashed\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Services/LiabilityService.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\<Illuminate\\Database\\Eloquent\\Model\>\:\:withTrashed\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Services/LiabilityService.php
+
+		-
+			message: '#^Method App\\Services\\LiabilityService\:\:createOrUpdate\(\) should return App\\Models\\Liability but returns Illuminate\\Database\\Eloquent\\Model\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/LiabilityService.php
+
+		-
+			message: '#^Method App\\Services\\LiabilityService\:\:find\(\) should return App\\Models\\Liability\|null but returns Illuminate\\Database\\Eloquent\\Model\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/LiabilityService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$deleted_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/RecurringTransactionService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/RecurringTransactionService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$user_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/RecurringTransactionService.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\:\:withTrashed\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Services/RecurringTransactionService.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\<Illuminate\\Database\\Eloquent\\Model\>\:\:withTrashed\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Services/RecurringTransactionService.php
+
+		-
+			message: '#^Cannot call method isPast\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: app/Services/RecurringTransactionService.php
+
+		-
+			message: '#^Cannot call method toDateString\(\) on string\.$#'
+			identifier: method.nonObject
+			count: 3
+			path: app/Services/RecurringTransactionService.php
+
+		-
+			message: '#^Method App\\Services\\RecurringTransactionService\:\:createOrUpdate\(\) should return App\\Models\\RecurringTransaction but returns Illuminate\\Database\\Eloquent\\Model\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/RecurringTransactionService.php
+
+		-
+			message: '#^Method App\\Services\\RecurringTransactionService\:\:find\(\) should return App\\Models\\RecurringTransaction\|null but returns Illuminate\\Database\\Eloquent\\Model\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/RecurringTransactionService.php
+
+		-
+			message: '#^Using nullsafe method call on non\-nullable type string\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 2
+			path: app/Services/RecurringTransactionService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$code\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/ReportService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$name\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Services/ReportService.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,App\\Models\\Transaction\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Services/ReportService.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Support\\Collection\<int,array\<string, mixed\>\>\:\:sortBy\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Services/ReportService.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>exchange_rate" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Services/ReportService.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>name" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Services/ReportService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$price_amount\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/SubscriptionService.php
+
+		-
+			message: '#^Access to an undefined property Laravel\\Cashier\\Checkout\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/SubscriptionService.php
+
+		-
+			message: '#^Access to an undefined property Laravel\\Cashier\\Checkout\:\:\$url\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/SubscriptionService.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Model\:\:monthlyPriceCents\(\)\.$#'
+			identifier: method.notFound
+			count: 2
+			path: app/Services/SubscriptionService.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Model\:\:totalMonths\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Services/SubscriptionService.php
+
+		-
+			message: '#^Method App\\Services\\SubscriptionService\:\:current\(\) should return array\{subscription\: App\\Models\\Subscription\|null, plan\: App\\Models\\SubscriptionPlan\|null\} but returns array\{subscription\: Laravel\\Cashier\\Subscription\|null, plan\: App\\Models\\SubscriptionPlan\|null\}\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/SubscriptionService.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Support\\Collection\<\(int\|string\),Illuminate\\Database\\Eloquent\\Model\>\:\:min\(\) expects \(callable\(Illuminate\\Database\\Eloquent\\Model\)\: int\)\|string\|null, Closure\(App\\Models\\SubscriptionPlan\)\: int given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Services/SubscriptionService.php
+
+		-
+			message: '#^Match expression does not handle remaining value\: string$#'
+			identifier: match.unhandled
+			count: 1
+			path: app/Services/SyncService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$deleted_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/TransactionService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/TransactionService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$user_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/TransactionService.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\:\:withTrashed\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Services/TransactionService.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\<Illuminate\\Database\\Eloquent\\Model\>\:\:withTrashed\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Services/TransactionService.php
+
+		-
+			message: '#^Method App\\Services\\TransactionService\:\:createOrUpdate\(\) should return App\\Models\\Transaction but returns Illuminate\\Database\\Eloquent\\Model\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/TransactionService.php
+
+		-
+			message: '#^Method App\\Services\\TransactionService\:\:find\(\) should return App\\Models\\Transaction\|null but returns Illuminate\\Database\\Eloquent\\Model\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/TransactionService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$deleted_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/TransferService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/TransferService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$user_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/TransferService.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\:\:withTrashed\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Services/TransferService.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\<Illuminate\\Database\\Eloquent\\Model\>\:\:withTrashed\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Services/TransferService.php
+
+		-
+			message: '#^Method App\\Services\\TransferService\:\:createOrUpdate\(\) should return App\\Models\\Transfer but returns Illuminate\\Database\\Eloquent\\Model\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/TransferService.php
+
+		-
+			message: '#^Method App\\Services\\TransferService\:\:find\(\) should return App\\Models\\Transfer\|null but returns Illuminate\\Database\\Eloquent\\Model\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/TransferService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$deleted_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/UserCategoryService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/UserCategoryService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$user_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/UserCategoryService.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\:\:withTrashed\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Services/UserCategoryService.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\<Illuminate\\Database\\Eloquent\\Model\>\:\:withTrashed\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Services/UserCategoryService.php
+
+		-
+			message: '#^Method App\\Services\\UserCategoryService\:\:createOrUpdate\(\) should return App\\Models\\UserCategory but returns Illuminate\\Database\\Eloquent\\Model\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/UserCategoryService.php
+
+		-
+			message: '#^Method App\\Services\\UserCategoryService\:\:find\(\) should return App\\Models\\UserCategory\|null but returns Illuminate\\Database\\Eloquent\\Model\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/UserCategoryService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$deleted_at\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/UserCurrencyService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/UserCurrencyService.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$user_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Services/UserCurrencyService.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\:\:withTrashed\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Services/UserCurrencyService.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\<Illuminate\\Database\\Eloquent\\Model\>\:\:withTrashed\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Services/UserCurrencyService.php
+
+		-
+			message: '#^Method App\\Services\\UserCurrencyService\:\:createOrUpdate\(\) should return App\\Models\\UserCurrency but returns Illuminate\\Database\\Eloquent\\Model\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/UserCurrencyService.php
+
+		-
+			message: '#^Method App\\Services\\UserCurrencyService\:\:find\(\) should return App\\Models\\UserCurrency\|null but returns Illuminate\\Database\\Eloquent\\Model\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Services/UserCurrencyService.php
+
+		-
+			message: '#^Instanceof between mixed and Illuminate\\Http\\Resources\\Json\\ResourceCollection will always evaluate to false\.$#'
+			identifier: instanceof.alwaysFalse
+			count: 1
+			path: app/Support/ApiResponse.php
